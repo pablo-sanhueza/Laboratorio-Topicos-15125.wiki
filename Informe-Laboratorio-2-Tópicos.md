@@ -1,5 +1,5 @@
 # Resumen
-En el presente informe se 
+Este informe presenta el primer avance con respecto al uso de Arduino. Para esto, se han programado dos circuitos led en el software de Arduino, el primer programa es el mas básico y realiza la operación de encender el led; el segundo programa modifica el delay de la señal del led, reduciendo la intermitencia de la luz generada. Tambien se responden diversas preguntas como por ejemplo: ¿Que es un led y como funciona? y ¿Como funciona un reloj de cuarzo?
 
 # Procedimiento
 Para realizar un circuito mediante un Arduino, es necesario tener conocimiento previo de programación y del funcionamiento de este; debido a ello, se comienza la experiencia con una explicación detallada del profesor y de los procedimientos a seguir durante el laboratorio.
@@ -10,7 +10,7 @@ Mediante el uso del software Arduino, se programa el primer circuito a utilizar;
 
 ![primer codigo](https://puu.sh/EthOS/a236034f37.png)
 
-Luego se realizan las conexiones en la placa de pruebas Protoboard, y se procede a conectar con el Arduino.
+Luego se realizan las conexiones en la placa de pruebas Protoboard. Para ello se conecta la señal de tierra o GND del Arduino a la linea negativa de la Protoboard, luego se conecta el pin 13 de la placa al positivo del led; cabe destacar el uso de una resistencia pequeña en caso de seguridad.
 
 ![primer circuito](https://puu.sh/Eti9Y/58a12c3735.png)
 
